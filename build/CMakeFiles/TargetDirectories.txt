@@ -1,0 +1,3 @@
+/home/wuzhujun/桌面/code/CPUallocater/build/CMakeFiles/cpuallocater.dir
+/home/wuzhujun/桌面/code/CPUallocater/build/CMakeFiles/edit_cache.dir
+/home/wuzhujun/桌面/code/CPUallocater/build/CMakeFiles/rebuild_cache.dir

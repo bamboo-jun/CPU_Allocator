@@ -1,0 +1,12 @@
+[
+    {"id": 1, "arrival_time": 0.0, "threads": 4, "cal_duration": 5.0, "priority": 0},
+    {"id": 2, "arrival_time": 1.0, "threads": 8, "cal_duration": 4.0, "priority": 1},
+    {"id": 3, "arrival_time": 2.0, "threads": 6, "cal_duration": 3.0, "priority": 0},
+    {"id": 4, "arrival_time": 3.0, "threads": 12, "cal_duration": 6.0, "priority": 1},
+    {"id": 5, "arrival_time": 4.0, "threads": 4, "cal_duration": 2.0, "priority": 0},
+    {"id": 6, "arrival_time": 5.0, "threads": 10, "cal_duration": 5.0, "priority": 1},
+    {"id": 7, "arrival_time": 6.0, "threads": 8, "cal_duration": 3.0, "priority": 0},
+    {"id": 8, "arrival_time": 7.0, "threads": 6, "cal_duration": 4.0, "priority": 1},
+    {"id": 9, "arrival_time": 8.0, "threads": 4, "cal_duration": 3.0, "priority": 0},
+    {"id": 10, "arrival_time": 9.0, "threads": 8, "cal_duration": 5.0, "priority": 1}
+]
